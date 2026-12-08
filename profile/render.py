@@ -31,161 +31,115 @@ from PIL import Image, ImageDraw
 PROFILE: dict[str, Any] = {
     "username": "gowtham-32112",
     "display_name": "Gowtham",
-    "status_text": "Building AI & APIs",
+    "status_text": "Building with AI & software",
     "roles": [
-        "Full-Stack Engineer",
-        "FastAPI & Cloud Builder",
-        "AI / Agentic Systems Dev",
-        "Problem Solver & Architect",
+        "Software Developer",
+        "AI / ML & GenAI",
+        "Agentic AI & Multi-Agent Systems",
+        "Web & Backend Developer",
     ],
-    "location": "Hyderabad, India",
-    "college": "B.Tech Computer Science · 2022–2026",
-    "learning": "Agentic AI, Distributed Systems & Multi-Cloud Networking",
+    "focus_lines": [
+        "Python · Java · JavaScript · SQL",
+        "LLMs · Google ADK · MCP · Gemini",
+        "React · Spring Boot · REST APIs",
+    ],
     "chat_pairs": [
-        ("Hey Gowtham, what are you building right now?", "Shipping SafeRoute — a full-stack civic hazard app on FastAPI & Supabase."),
-        ("What stack do you reach for first?", "Python, FastAPI, PostgreSQL & Docker for backend; clean JS/TS up front."),
-        ("What keeps you hooked outside work?", "Multi-cloud networking labs, system design & squeezing latency out of APIs."),
-        ("How do you approach tough engineering bugs?", "Write a failing test first, trace from first principles, ship clean PRs."),
+        ("What kind of systems are you exploring?", "Agentic AI, LLMs, MCP servers and multi-agent workflows."),
+        ("What are you building with AI?", "KrishiSeva Agent: a crop disease advisor using Google ADK and Gemini."),
+        ("What else is in your project mix?", "SafeRoute, a community road-hazard reporting and safer-route app."),
+        ("What do you use across the stack?", "Python, Java, JavaScript, SQL, React, Spring Boot and REST APIs."),
     ],
     "orbit_logos": [
-        "python", "fastapi", "supabase", "javascript",
-        "docker", "amazonaws", "git", "linux",
+        "python", "javascript", "react", "html5",
+        "css3", "amazonaws", "git", "github",
     ],
     "tech_rings": [
         {
             "title": "BACKEND & DATA",
-            "color": "#FF8A3D",
+            "color": "#38BDF8",
             "dir": 1,
             "tools": [
-                "python", "fastapi", "django", "nodejs", "express", "postgresql",
-                "supabase", "redis", "graphql", "sqlite", "pytest", "pydantic",
+                "python", "fastapi", "javascript", "react", "html5", "css3",
+                "postgresql", "supabase", "git", "github", "amazonaws", "linux",
             ],
         },
         {
             "title": "CLOUD & AI SYSTEMS",
-            "color": "#8FD694",
+            "color": "#2DD4BF",
             "dir": -1,
             "tools": [
-                "amazonaws", "microsoftazure", "googlecloud", "docker", "kubernetes", "linux",
-                "nginx", "terraform", "openai", "langchain", "pandas", "numpy",
+                "python", "fastapi", "postgresql", "supabase", "amazonaws", "linux",
+                "git", "github", "javascript", "react", "html5", "css3",
             ],
         },
         {
             "title": "FRONTEND & TOOLING",
-            "color": "#FFD45C",
+            "color": "#A78BFA",
             "dir": 1,
             "tools": [
-                "javascript", "typescript", "react", "nextdotjs", "html5", "css3",
-                "tailwindcss", "git", "github", "githubactions", "postman", "visualstudiocode",
+                "javascript", "react", "html5", "css3", "python", "fastapi",
+                "git", "github", "amazonaws", "postgresql", "supabase", "linux",
             ],
-        },
-    ],
-    "competitive": [
-        {
-            "slug": "leetcode",
-            "title": "LeetCode",
-            "handle": "@gowtham-32112",
-            "stat": "320+ Solved",
-            "sub": "Top 18% · DSA & Dynamic Programming",
-            "progress": 0.78,
-            "bg": "#FF8A3D",
-            "url": "https://leetcode.com/u/gowtham-32112/",
-        },
-        {
-            "slug": "codechef",
-            "title": "CodeChef",
-            "handle": "@gowtham_32112",
-            "stat": "3★ · 1640",
-            "sub": "Division 2 · Weekly Contests",
-            "progress": 0.68,
-            "bg": "#FF9EB1",
-            "url": "https://www.codechef.com/users/gowtham_32112",
-        },
-        {
-            "slug": "geeksforgeeks",
-            "title": "GeeksforGeeks",
-            "handle": "@gowtham32112",
-            "stat": "260+ Problems",
-            "sub": "Coding Score 740 · SQL & Graphs",
-            "progress": 0.72,
-            "bg": "#8FD694",
-            "url": "https://www.geeksforgeeks.org/user/gowtham32112/",
-        },
-        {
-            "slug": "hackerrank",
-            "title": "HackerRank",
-            "handle": "@gowtham_32112",
-            "stat": "5★ Python & SQL",
-            "sub": "Gold Badges · Problem Solving",
-            "progress": 0.88,
-            "bg": "#FFD45C",
-            "url": "https://www.hackerrank.com/profile/gowtham_32112",
         },
     ],
     "projects": [
         {
-            "name": "SafeRoute",
-            "desc1": "Full-stack civic hazard-reporting platform with",
-            "desc2": "analytics heatmaps, escalation workflows & 197 tests.",
+            "name": "KrishiSeva Agent",
+            "desc1": "Multi-agent crop disease advisor for Indian farmers",
+            "desc2": "built with Google ADK and Gemini vision.",
             "lang": "Python",
-            "tech": ["python", "fastapi", "supabase", "postgresql"],
-            "bg": "#FF8A3D",
+            "tech": ["python"],
+            "bg": "#38BDF8",
+            "url": "https://github.com/gowtham-32112/KrishiSeva-Agent",
+        },
+        {
+            "name": "SafeRoute",
+            "desc1": "Community road-hazard reporting on an interactive",
+            "desc2": "map, with AI suggestions and safer route planning.",
+            "lang": "Python",
+            "tech": ["python", "fastapi", "supabase"],
+            "bg": "#2DD4BF",
             "url": "https://github.com/gowtham-32112/SafeRoute",
         },
         {
-            "name": "MultiCloud-Mesh",
-            "desc1": "Reference MCNA blueprints for AWS, Azure & GCP",
-            "desc2": "covering BGP routing, IPSec tunnels & FinOps rules.",
-            "lang": "HCL",
-            "tech": ["amazonaws", "microsoftazure", "googlecloud", "terraform"],
-            "bg": "#FFD45C",
-            "url": "https://github.com/gowtham-32112",
-        },
-        {
-            "name": "AgentFlow-Lab",
-            "desc1": "Modular LLM tool-calling orchestrator with webhook",
-            "desc2": "triggers, structured Pydantic schemas & Docker setup.",
+            "name": "RAMA AI Assistant",
+            "desc1": "Python voice assistant with local Ollama chat,",
+            "desc2": "voice input, notes and everyday desktop tools.",
             "lang": "Python",
-            "tech": ["python", "openai", "langchain", "docker"],
-            "bg": "#8FD694",
-            "url": "https://github.com/gowtham-32112",
+            "tech": ["python"],
+            "bg": "#A78BFA",
+            "url": "https://github.com/gowtham-32112/RAMA-AI-Assistant",
         },
         {
-            "name": "QueryForge-SQL",
-            "desc1": "Interactive relational schema benchmark & SQL query",
-            "desc2": "tuning suite with automated pytest plan checks.",
-            "lang": "SQL",
-            "tech": ["postgresql", "sqlite", "python", "pytest"],
-            "bg": "#FF9EB1",
-            "url": "https://github.com/gowtham-32112",
+            "name": "BudgetByte",
+            "desc1": "Multi-currency expense tracker designed for",
+            "desc2": "students, with budgets and spending insights.",
+            "lang": "Web app",
+            "tech": [],
+            "bg": "#FBBF24",
+            "url": "https://github.com/gowtham-32112/BudgetByte",
         },
     ],
     "links": [
-        {"slug": "gmail", "label": "Email", "accent": "#FF8A3D", "url": "mailto:gowtham@example.com"},
-        {"slug": "linkedin", "label": "LinkedIn", "accent": "#FFD45C", "url": "https://www.linkedin.com/in/gowtham-32112/"},
-        {"slug": "github", "label": "GitHub", "accent": "#8FD694", "url": "https://github.com/gowtham-32112"},
-        {"slug": "leetcode", "label": "LeetCode", "accent": "#FF8A3D", "url": "https://leetcode.com/u/gowtham-32112/"},
-        {"slug": "codechef", "label": "CodeChef", "accent": "#FF9EB1", "url": "https://www.codechef.com/users/gowtham_32112"},
-        {"slug": "geeksforgeeks", "label": "GFG", "accent": "#8FD694", "url": "https://www.geeksforgeeks.org/user/gowtham32112/"},
-        {"slug": "hackerrank", "label": "HackerRank", "accent": "#FFD45C", "url": "https://www.hackerrank.com/profile/gowtham_32112"},
+        {"slug": "github", "label": "GitHub", "accent": "#38BDF8", "url": "https://github.com/gowtham-32112"},
     ],
-    "footer_text": "Thanks for stopping by — let's build something that scales.",
+    "footer_text": "Curious by default. Building one useful thing at a time.",
 }
 
 # ==============================================================================
 # DESIGN TOKENS
 # ==============================================================================
-BG = "#0F1012"
-BG_ELEV = "#17191D"
-BORDER = "#26292E"
-TEXT = "#F3EEE6"
-MUTED = "#A29C94"
-TANGERINE = "#FF8A3D"
-BUTTER = "#FFD45C"
-SAGE = "#8FD694"
-BLUSH = "#FF9EB1"
-HEAT = ["#1C1E22", "#2E4429", "#4C7A38", "#8FD694", "#FFD45C", "#FF8A3D"]
-LANG_PALETTE = [TANGERINE, BUTTER, SAGE, BLUSH, "#D49B6A", "#7EB383"]
+BG = "#0B1220"
+BG_ELEV = "#111C2E"
+BORDER = "#203047"
+TEXT = "#E2E8F0"
+MUTED = "#94A3B8"
+TANGERINE = "#38BDF8"
+BUTTER = "#A78BFA"
+SAGE = "#2DD4BF"
+BLUSH = "#FBBF24"
+HEAT = ["#111C2E", "#164E63", "#0E7490", "#0891B2", "#38BDF8", "#2DD4BF"]
+LANG_PALETTE = [TANGERINE, SAGE, BUTTER, BLUSH, "#60A5FA", "#34D399"]
 
 ROOT = Path(__file__).resolve().parent
 CARDS_DIR = ROOT / "cards"
@@ -437,63 +391,6 @@ query($login: String!) {
 """
 
 
-def build_sample_data(username: str) -> dict[str, Any]:
-    today = dt.date.today()
-    start = today - dt.timedelta(days=364)
-    start -= dt.timedelta(days=(start.weekday() + 1) % 7)  # Sunday aligned
-    weeks = []
-    cur = start
-    total = 0
-    for w in range(53):
-        days = []
-        for d in range(7):
-            if cur > today:
-                cnt = 0
-            else:
-                seed = (w * 37 + d * 17 + 13) % 29
-                wave = math.sin(w * 0.35 + d * 0.5)
-                cnt = 0 if seed < 7 else max(1, int((seed % 11) + (wave + 1.2) * 3))
-                if w == 46 and d == 3:
-                    cnt = 26
-                if cur >= today - dt.timedelta(days=14):
-                    cnt = max(2, cnt)
-            total += cnt
-            days.append({"contributionCount": cnt, "date": cur.isoformat(), "weekday": d})
-            cur += dt.timedelta(days=1)
-        weeks.append({"contributionDays": days})
-    return {
-        "is_sample": True,
-        "username": username,
-        "created_at": "2023-06-15",
-        "account_years": 3.5,
-        "followers": 48,
-        "stars": 142,
-        "repos": 28,
-        "contributed_to": 14,
-        "commits": 842,
-        "prs": 64,
-        "issues": 51,
-        "total_contributions": total,
-        "weeks": weeks,
-        "languages": [
-            ("Python", 482000),
-            ("JavaScript", 218000),
-            ("TypeScript", 145000),
-            ("SQL", 98000),
-            ("HTML", 64000),
-            ("CSS", 51000),
-        ],
-        "achievements": [
-            {"name": "Pull Shark", "tier": "x2", "glyph": "shark"},
-            {"name": "Quickdraw", "tier": "", "glyph": "bolt"},
-            {"name": "YOLO", "tier": "", "glyph": "rocket"},
-            {"name": "Pair Extraordinaire", "tier": "x2", "glyph": "pair"},
-            {"name": "Starstruck", "tier": "", "glyph": "star"},
-            {"name": "Galaxy Brain", "tier": "", "glyph": "brain"},
-        ],
-    }
-
-
 def scrape_achievements(username: str) -> list[dict[str, str]]:
     url = f"https://github.com/{username}?tab=achievements"
     glyph_map = {
@@ -537,8 +434,7 @@ def scrape_achievements(username: str) -> list[dict[str, str]]:
 def fetch_github_data(username: str) -> dict[str, Any]:
     token = os.getenv("GITHUB_TOKEN", "").strip()
     if not token:
-        print("[info] GITHUB_TOKEN not set — using clearly labelled sample data.", file=sys.stderr)
-        return build_sample_data(username)
+        raise RuntimeError("GITHUB_TOKEN is required to render accurate GitHub stats.")
     try:
         payload = json.dumps({"query": GRAPHQL_QUERY, "variables": {"login": username}}).encode()
         req = urllib.request.Request(
@@ -568,17 +464,12 @@ def fetch_github_data(username: str) -> dict[str, Any]:
                 lname = edge["node"]["name"]
                 lang_bytes[lname] = lang_bytes.get(lname, 0) + int(edge["size"])
         languages = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:6]
-        if not languages:
-            languages = [("Python", 100)]
 
         cc = user["contributionsCollection"]
         cal = cc["contributionCalendar"]
         achievements = scrape_achievements(username)
-        if not achievements:
-            achievements = build_sample_data(username)["achievements"]
 
         return {
-            "is_sample": False,
             "username": username,
             "created_at": created,
             "account_years": years,
@@ -595,8 +486,7 @@ def fetch_github_data(username: str) -> dict[str, Any]:
             "achievements": achievements,
         }
     except Exception as exc:
-        print(f"[warn] GitHub API failed ({exc}) — falling back to sample data.", file=sys.stderr)
-        return build_sample_data(username)
+        raise RuntimeError(f"GitHub API failed; refusing to render fabricated stats: {exc}") from exc
 
 
 def fetch_avatar(username: str) -> tuple[str, list[tuple[int, int, str]]]:
@@ -699,18 +589,6 @@ def icon_svg(icons: dict[str, Any], slug: str, x: float, y: float, size: float, 
     sc = size / 24.0
     op = f' opacity="{opacity:.2f}"' if opacity < 0.999 else ""
     return f'<g transform="translate({x:.1f},{y:.1f}) scale({sc:.4f})"{op}><path d="{esc(ic["path"])}" fill="{color}"/></g>'
-
-
-def add_sample_pill(doc: SVGDoc, is_sample: bool) -> None:
-    if not is_sample:
-        return
-    label = "SAMPLE DATA"
-    w = doc.measure(label, "mono-400", 10) + 16
-    x = doc.w - w - 18
-    doc.body.append(
-        f'<rect x="{x:.1f}" y="14" width="{w:.1f}" height="20" rx="10" fill="{BG_ELEV}" stroke="{TANGERINE}" stroke-width="1"/>'
-    )
-    doc.body.append(doc.text_el(x + w / 2, 27.5, label, "mono-400", 10, TANGERINE, "middle"))
 
 
 # ==============================================================================
@@ -918,9 +796,9 @@ def render_header(data: dict[str, Any], fonts: FontManager, icons: dict[str, Any
 
     # Info lines with custom drawn icons
     info_lines = [
-        ("pin", PROFILE["location"], TANGERINE),
-        ("cap", PROFILE["college"], BUTTER),
-        ("spark", f"Learning: {PROFILE['learning']}", SAGE),
+        ("pin", PROFILE["focus_lines"][0], TANGERINE),
+        ("cap", PROFILE["focus_lines"][1], BUTTER),
+        ("spark", PROFILE["focus_lines"][2], SAGE),
     ]
     iy = 222.0
     for kind, val, col in info_lines:
@@ -958,7 +836,6 @@ def render_header(data: dict[str, Any], fonts: FontManager, icons: dict[str, Any
         doc.body.append(doc.text_el(mx + 26, my + 39, val, "bricolage-800", 24, TEXT))
         doc.body.append(doc.text_el(mx + 26, my + 56, label, "mono-400", 10, MUTED))
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1144,38 +1021,16 @@ def render_tech_stack(fonts: FontManager, icons: dict[str, Any]) -> str:
 
 
 # ==============================================================================
-# CARD 4a: GITHUB STATS — ISOMETRIC 3D BARS + GOLD FLIPPING RANK COIN (630 x 340)
+# CARD 4a: GITHUB STATS — ISOMETRIC 3D BARS + FLIPPING GITHUB COIN (630 x 340)
 # ==============================================================================
-def compute_rank(data: dict[str, Any]) -> str:
-    score = (
-        data["commits"] * 0.4
-        + data["prs"] * 4
-        + data["issues"] * 2
-        + data["stars"] * 5
-        + data["followers"] * 3
-        + data["repos"] * 4
-    )
-    if score >= 2500:
-        return "S"
-    if score >= 1400:
-        return "A+"
-    if score >= 850:
-        return "A"
-    if score >= 450:
-        return "A-"
-    if score >= 220:
-        return "B+"
-    return "B"
-
-
 def render_stats_card(data: dict[str, Any], fonts: FontManager) -> str:
     doc = SVGDoc(630, 340, fonts)
     doc.defs.extend([
         '<linearGradient id="goldCoin" x1="0%" y1="0%" x2="100%" y2="100%">'
-        '<stop offset="0%" stop-color="#FFF2B2"/><stop offset="45%" stop-color="#FFD45C"/>'
-        '<stop offset="100%" stop-color="#C98A1B"/></linearGradient>',
+        '<stop offset="0%" stop-color="#BAF7F0"/><stop offset="45%" stop-color="#2DD4BF"/>'
+        '<stop offset="100%" stop-color="#0E7490"/></linearGradient>',
         '<linearGradient id="goldEdge" x1="0%" y1="0%" x2="0%" y2="100%">'
-        '<stop offset="0%" stop-color="#9A6412"/><stop offset="100%" stop-color="#5C3A06"/></linearGradient>',
+        '<stop offset="0%" stop-color="#0E7490"/><stop offset="100%" stop-color="#164E63"/></linearGradient>',
     ])
 
     if not STATIC:
@@ -1196,11 +1051,11 @@ def render_stats_card(data: dict[str, Any], fonts: FontManager) -> str:
     doc.body.append(doc.text_el(28, 60, "log-scaled isometric overview", "mono-400", 11, MUTED))
 
     stats = [
-        ("Commits", data["commits"], TANGERINE, "#CC6420", "#FFA76A"),
-        ("Stars", data["stars"], BUTTER, "#C99F2E", "#FFE48F"),
-        ("PRs", data["prs"], SAGE, "#5BA361", "#B0E6B4"),
-        ("Issues", data["issues"], BLUSH, "#CC6C80", "#FFC0CD"),
-        ("Contrib", data["contributed_to"], "#E3A87C", "#B07A52", "#F2C7A5"),
+        ("Commits", data["commits"], TANGERINE, "#0369A1", "#7DD3FC"),
+        ("Stars", data["stars"], BUTTER, "#6D28D9", "#C4B5FD"),
+        ("PRs", data["prs"], SAGE, "#0F766E", "#5EEAD4"),
+        ("Issues", data["issues"], BLUSH, "#B45309", "#FDE68A"),
+        ("Contrib", data["contributed_to"], "#60A5FA", "#1D4ED8", "#93C5FD"),
     ]
     max_log = max(math.log10(max(1, s[1]) + 1) for s in stats) or 1.0
     base_y = 276.0
@@ -1246,21 +1101,19 @@ def render_stats_card(data: dict[str, Any], fonts: FontManager) -> str:
         )
         doc.body.append(doc.text_el(bx, base_y + 34, label, "mono-400", 11, MUTED, "middle"))
 
-    # Gold 3D rank coin
-    rank = compute_rank(data)
+    # Decorative GitHub coin; profile metrics remain the real numbers above.
     cx, cy = 534.0, 178.0
     doc.body.append(f'<ellipse cx="{cx}" cy="{cy+82}" rx="46" ry="9" fill="#000000" opacity="0.5"/>')
     doc.body.append('<g class="coinFlip">')
     doc.body.append(
         f'<circle cx="{cx+5}" cy="{cy}" r="56" fill="url(#goldEdge)"/>'
-        f'<circle cx="{cx}" cy="{cy}" r="56" fill="url(#goldCoin)" stroke="#FFF4C2" stroke-width="2"/>'
-        f'<circle cx="{cx}" cy="{cy}" r="45" fill="none" stroke="#9A6412" stroke-width="1.5" stroke-dasharray="4 3"/>'
+        f'<circle cx="{cx}" cy="{cy}" r="56" fill="url(#goldCoin)" stroke="#BAF7F0" stroke-width="2"/>'
+        f'<circle cx="{cx}" cy="{cy}" r="45" fill="none" stroke="#0E7490" stroke-width="1.5" stroke-dasharray="4 3"/>'
     )
-    doc.body.append(doc.text_el(cx, cy + 16, rank, "bricolage-800", 44, "#2B1B04", "middle"))
+    doc.body.append(doc.text_el(cx, cy + 16, "GH", "bricolage-800", 38, "#042F2E", "middle"))
     doc.body.append("</g>")
-    doc.body.append(doc.text_el(cx, cy + 108, "PROFILE RANK", "mono-400", 11, BUTTER, "middle"))
+    doc.body.append(doc.text_el(cx, cy + 108, "GITHUB", "mono-400", 11, SAGE, "middle"))
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1368,7 +1221,6 @@ def render_languages_card(data: dict[str, Any], fonts: FontManager) -> str:
         )
         ly += 36.0
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1434,7 +1286,6 @@ def render_streak_card(data: dict[str, Any], streaks: dict[str, Any], fonts: Fon
         doc.text_el(1067, 156, f"{fmt_date_short(streaks['long_start'])} – {fmt_date_short(streaks['long_end'])}", "mono-400", 12, MUTED, "middle")
     )
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1599,7 +1450,6 @@ def render_tetris_card(data: dict[str, Any], fonts: FontManager) -> str:
         doc.body.append(f'<rect x="{lx + idx*20:.1f}" y="{ly:.1f}" width="14" height="14" rx="3" fill="{col}"/>')
     doc.body.append(doc.text_el(lx + len(HEAT) * 20 + 6, ly + 12, "More", "mono-400", 11, MUTED))
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1718,7 +1568,6 @@ def render_activity_ribbon(data: dict[str, Any], streaks: dict[str, Any], fonts:
     )
     doc.body.append(doc.text_el(tx + pw / 2, ty + 15.5, ptxt, "mono-400", 11, BUTTER, "middle"))
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1825,7 +1674,6 @@ def render_trophy_cabinet(data: dict[str, Any], fonts: FontManager) -> str:
             f'<rect x="{cx-bw/2:.1f}" y="286" width="{max(6.0, bw*prog):.1f}" height="5" rx="2.5" fill="{acc}"/>'
         )
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -1894,7 +1742,6 @@ def render_achievements_card(data: dict[str, Any], fonts: FontManager) -> str:
             )
         doc.body.append(doc.text_el(cx, 212, a["name"], "bricolage-700", 13, TEXT, "middle"))
 
-    add_sample_pill(doc, data["is_sample"])
     return doc.render()
 
 
@@ -2088,9 +1935,6 @@ def main() -> None:
     write_card("07-activity-ribbon.svg", render_activity_ribbon(data, streaks, fonts))
     write_card("08-trophy-cabinet.svg", render_trophy_cabinet(data, fonts))
     write_card("09-achievements.svg", render_achievements_card(data, fonts))
-
-    for idx, cp in enumerate(PROFILE["competitive"][:4]):
-        write_card(f"10{chr(97+idx)}-{cp['slug']}.svg", render_cp_card(cp, fonts, icons))
 
     for idx, proj in enumerate(PROFILE["projects"][:4]):
         write_card(f"11{chr(97+idx)}-project-{idx+1}.svg", render_project_card(proj, fonts, icons))
