@@ -1,72 +1,39 @@
-<p align="center">
-  <img src="./profile/cards/01-header.svg" width="100%" alt="Gowtham Header" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gowtham-32112&color=FF8A3D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+# Gowtham
 
-<p align="center">
-  <img src="./profile/cards/02-about-chat.svg" width="100%" alt="About Me Chat" />
-</p>
+### Software Developer · AI / ML & GenAI
 
-<p align="center">
-  <img src="./profile/cards/03-tech-stack.svg" width="100%" alt="3D Tech Stack Rings" />
-</p>
+Building practical software with Python, web technologies, and AI.
 
-<p align="center">
-  <img src="./profile/cards/04a-github-stats.svg" width="49%" alt="GitHub Stats" />
-  <img src="./profile/cards/04b-languages.svg" width="49%" alt="Most Used Languages" />
-</p>
+[GitHub](https://github.com/gowtham-32112) · [Repositories](https://github.com/gowtham-32112?tab=repositories)
 
-<p align="center">
-  <img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution Streak" />
-</p>
+</div>
 
-<p align="center">
-  <img src="./profile/cards/06-contribution-tetris.svg" width="100%" alt="Contribution Tetris" />
-</p>
+---
 
-<p align="center">
-  <img src="./profile/cards/07-activity-ribbon.svg" width="100%" alt="60-Day Activity Ribbon" />
-</p>
+## Skills
 
-<p align="center">
-  <img src="./profile/cards/08-trophy-cabinet.svg" width="100%" alt="Trophy Cabinet" />
-</p>
+**Languages:** Python · SQL · JavaScript · Java<br>
+**AI / ML & GenAI:** LLMs · Agentic AI / Multi-Agent Systems · Google ADK · Google Gemini API · MCP Servers · Prompt Engineering · Ollama (LLaMA 3.2) · HuggingFace<br>
+**Web & Backend:** REST APIs · JSON · HTML · CSS · React.js · Spring Boot<br>
+**Databases:** SQL · MySQL · MongoDB<br>
+**Cloud & Build Tools:** AWS (Amazon Web Services) · Git · GitHub · Maven<br>
+**Other Tools:** VS Code · Eclipse IDE · n8n · Android Studio
 
-<p align="center">
-  <img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
-</p>
+## Featured projects
 
-<p align="center">
-  <a href="https://leetcode.com/u/gowtham-32112/"><img src="./profile/cards/10a-leetcode.svg" width="49%" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/gowtham_32112"><img src="./profile/cards/10b-codechef.svg" width="49%" alt="CodeChef" /></a>
-</p>
-<p align="center">
-  <a href="https://www.geeksforgeeks.org/user/gowtham32112/"><img src="./profile/cards/10c-geeksforgeeks.svg" width="49%" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/profile/gowtham_32112"><img src="./profile/cards/10d-hackerrank.svg" width="49%" alt="HackerRank" /></a>
-</p>
+- [KrishiSeva Agent](https://github.com/gowtham-32112/KrishiSeva-Agent) — multi-agent crop disease advisor using Google ADK and Gemini.
+- [SafeRoute](https://github.com/gowtham-32112/SafeRoute) — community road-hazard reporting and safer route planning.
+- [RAMA AI Assistant](https://github.com/gowtham-32112/RAMA-AI-Assistant) — Python voice assistant with local Ollama chat.
+- [BudgetByte](https://github.com/gowtham-32112/BudgetByte) — student focused, multi-currency expense tracker.
 
-<p align="center">
-  <a href="https://github.com/gowtham-32112/SafeRoute"><img src="./profile/cards/11a-project-1.svg" width="49%" alt="SafeRoute" /></a>
-  <a href="https://github.com/gowtham-32112"><img src="./profile/cards/11b-project-2.svg" width="49%" alt="MultiCloud-Mesh" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/gowtham-32112"><img src="./profile/cards/11c-project-3.svg" width="49%" alt="AgentFlow-Lab" /></a>
-  <a href="https://github.com/gowtham-32112"><img src="./profile/cards/11d-project-4.svg" width="49%" alt="QueryForge-SQL" /></a>
-</p>
+## GitHub
 
-<p align="center">
-  <a href="mailto:gowtham@example.com"><img src="./profile/cards/12a-link-gmail.svg" width="13.4%" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/gowtham-32112/"><img src="./profile/cards/12b-link-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
-  <a href="https://github.com/gowtham-32112"><img src="./profile/cards/12c-link-github.svg" width="13.4%" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/gowtham-32112/"><img src="./profile/cards/12d-link-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/gowtham_32112"><img src="./profile/cards/12e-link-codechef.svg" width="13.4%" alt="CodeChef" /></a>
-  <a href="https://www.geeksforgeeks.org/user/gowtham32112/"><img src="./profile/cards/12f-link-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/profile/gowtham_32112"><img src="./profile/cards/12g-link-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="./profile/cards/13-footer.svg" width="100%" alt="Footer" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=gowtham-32112&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=2DD4BF" alt="GitHub stats for Gowtham" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gowtham-32112&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages on GitHub" />
+
+</div>
