@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gowtham-32112"><img src="./profile/cards/12a-link-github.svg" width="172" alt="Visit Gowtham's GitHub" /></a>
+  <a href="https://github.com/gowthamkumarratcha"><img src="./profile/cards/12a-link-github.svg" width="172" alt="Visit Gowtham's GitHub" /></a>
 </p>
 
 <p align="center">
