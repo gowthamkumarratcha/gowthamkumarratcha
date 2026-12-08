@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="56" viewBox="0 0 172 56" role="img">
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-style:normal;src:url('data:font/woff;base64,d09GRgABAAAAAAVsAA8AAAAABxQAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAEhAAAABUAAAAWABEAAkdQT1MAAAScAAAAVQAAAHwr3SSXR1NVQgAABPQAAAApAAAAKrj6uPRPUy8yAAAByAAAAFEAAABgZuhXZFNUQVQAAAUgAAAASgAAAFZkxFO4Y21hcAAAAigAAAAsAAAANAAMAJpnYXNwAAAEfAAAAAgAAAAIAAAAEGdseWYAAAJcAAAApAAAAKSA5NCnaGVhZAAAAVgAAAA2AAAANiQvLxNoaGVhAAABkAAAACAAAAAkBnAB5GhtdHgAAAIcAAAADAAAAAwHswDDbG9jYQAAAlQAAAAIAAAACAAUAFJtYXhwAAABsAAAABcAAAAgAAUALG5hbWUAAAMAAAABaAAAAxBTJXHQcG9zdAAABGgAAAATAAAAIP+fADIAAQAAAAEAQqeJ1uhfDzz1AAMD6AAAAADbDUujAAAAAOc9n7cAMf/yApsCogABAAYAAgAAAAAAAHicY2BkYGBe9O8TAwPTRQZDBlmm2QxAERTADAB0lQRZeJxjYGRgYGBm0GYA0QxQEgkAAATrADIAeJxjYGFyZdrDwMrAwNTFFMHAwOANoRnjGIwYrYGi3GysLCxMDEwsQDlGBiTgGOITxLCAwY3BnXnRv08MDCwdjBNgaph4maYAKQUGXgD4lgsBAAAAApEASQJRAEkC0QAxeJxjYGBgYmBgYAZiESDJCKZZGBSANAsQgvju//8DSbf////vBvMZAFMRBqMAAAAAABQAUgABAEkAAAI0ApQACQAAMxEhFSEVIRUhFUkB6/6lATb+ygKUe6x29wAAAQAx//ICmwKiACoAAAUiJiY1ND4CMzIeAhcHLgIjIgYGFRQeAjMyNjY3IzUhESM3Iw4CAU5RgUsrU3pQPGJIKQKIAic/JzZNKBcuQCosQScCfQELZAISEDZVDkuVcVOBWzAcNEkuKio2GzFlTTtVOBsdPS9o/qmpPFEqeJyVUk1PwkAUnC1o6ke4ePHYk9EYC0VDQE8i0YsBYwgcjIcKbdWARbeY6I/yF3j013j0Fzj7WNTABbN57ey8efNedwuggDfkoPIrAD4YE6ywxd0EO3DxaXEODXxZnEdJVSxeQkfFFi/DV+8WF1BRtlYBm45nscK6U7XYwarTsNj97aXW4DpNizeo7+AEKUZ4wRPukOAWGTyUUWKUidpkIr7rku9RO0BIneHOyKXUR9B4xFi4C+HuiXvidEw+o0dKXnO/LR0ydtQ4RJEroa9RjHEDXzoMyYbiO2AuYmUm3UNOWaRqdpKdBaerS76PgH1KXAGOOF8b57gkmveYd9j78Vj0PKb6jnyHZk2KB/J/Z0gQsyoVpcYVWR81xj6Xz9oIz6hilzpzKzXuAz5jXP9z5tmT16w09SOymp3MdAO+zV0lzLdwyrNpSd50CZn1RPVK3y5j+sd0ifpyiwEORN8Ul6Gp+Qb5fnlCeJxjYGYAg/9zGIwYsAAAKoMB0QAAAQAB//8AD3icY2BkYGDgYYAARiBkApEAARUAFAAAAHicY2BkYGDgYlBhMGJgcnHzCWHgy0ksyWPgY2ABijP8/88AkmfMTi3KY+AAscCYhYETyGMEYyagCAeQlAHrUGHQAbKZGeDg/3ewGghGQLAIAA3dCb4AAAB4nGNgZGBg4GJQY9BgYHJx8wlh4MtJLMljkGBgAYoz/P/PAAcAbZcFXQAAAHicHYlBCoAwAMPSCjIQPKhnX+CzBu6m4GDg23yc2yikgSBEYAC2zgNf9/Oqaok5yaicKUuYkYWdltDE3K7OWondXRH8wQ9W8gcwAAA=') format('woff');}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important;}}
+
+@media (prefers-reduced-motion: no-preference) {
+  .glowLine { animation: pulseLine 3s ease-in-out infinite; }
+  @keyframes pulseLine { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+}
+
+</style>
+<defs>
+<filter id="uGlow" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="0.5" y="0.5" width="171" height="55" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1"/>
+<g transform="translate(57.3,16.0) scale(0.8333)"><path d="M21.45 14.315c-.143.28-.334.532-.565.745a3.691 3.691 0 0 1-1.108.694 4.51 4.51 0 0 1-3.116-.035 3.742 3.742 0 0 1-1.466-1.088l-1.47-1.66h7.508c.262.423.384.918.217 1.354zm-18.9 0c-.167-.436-.045-.93.217-1.354h7.508l-1.47 1.66a3.742 3.742 0 0 1-1.466 1.088 4.51 4.51 0 0 1-3.116.035 3.691 3.691 0 0 1-1.108-.694 2.4 2.4 0 0 1-.565-.745zM18.2 7.5a5.8 5.8 0 0 0-5.4 3.6h-.6A5.8 5.8 0 1 0 6 17.5a5.7 5.7 0 0 0 5.3-3.5h1.4a5.7 5.7 0 1 0 5.5-6.5z" fill="#2F8D46"/></g>
+<text x="86.3" y="31.0" fill="#F3EEE6" font-family="'Bricolage Grotesque',system-ui,sans-serif" font-weight="700" font-size="14" text-anchor="start" >GFG</text>
+<rect class="glowLine" x="24" y="47" width="124" height="3" rx="1.5" fill="#8FD694" filter="url(#uGlow)"/>
+</svg>
