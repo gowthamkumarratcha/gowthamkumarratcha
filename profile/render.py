@@ -29,7 +29,7 @@ from PIL import Image, ImageDraw
 # PROFILE CONFIGURATION (customize your details here)
 # ==============================================================================
 PROFILE: dict[str, Any] = {
-    "username": "gowtham-32112",
+    "username": "gowthamkumarratcha",
     "display_name": "Gowtham",
     "status_text": "Building with AI & software",
     "roles": [
@@ -90,7 +90,7 @@ PROFILE: dict[str, Any] = {
             "lang": "Python",
             "tech": ["python"],
             "bg": "#38BDF8",
-            "url": "https://github.com/gowtham-32112/KrishiSeva-Agent",
+            "url": "https://github.com/gowthamkumarratcha/KrishiSeva-Agent",
         },
         {
             "name": "SafeRoute",
@@ -99,7 +99,7 @@ PROFILE: dict[str, Any] = {
             "lang": "Python",
             "tech": ["python", "fastapi", "supabase"],
             "bg": "#2DD4BF",
-            "url": "https://github.com/gowtham-32112/SafeRoute",
+            "url": "https://github.com/gowthamkumarratcha/SafeRoute",
         },
         {
             "name": "RAMA AI Assistant",
@@ -108,7 +108,7 @@ PROFILE: dict[str, Any] = {
             "lang": "Python",
             "tech": ["python"],
             "bg": "#A78BFA",
-            "url": "https://github.com/gowtham-32112/RAMA-AI-Assistant",
+            "url": "https://github.com/gowthamkumarratcha/RAMA-AI-Assistant",
         },
         {
             "name": "BudgetByte",
@@ -117,11 +117,11 @@ PROFILE: dict[str, Any] = {
             "lang": "Web app",
             "tech": [],
             "bg": "#FBBF24",
-            "url": "https://github.com/gowtham-32112/BudgetByte",
+            "url": "https://github.com/gowthamkumarratcha/BudgetByte",
         },
     ],
     "links": [
-        {"slug": "github", "label": "GitHub", "accent": "#38BDF8", "url": "https://github.com/gowtham-32112"},
+        {"slug": "github", "label": "GitHub", "accent": "#38BDF8", "url": "https://github.com/gowthamkumarratcha"},
     ],
     "footer_text": "Curious by default. Building one useful thing at a time.",
 }
