@@ -36,12 +36,12 @@
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/gowtham-32112/KrishiSeva-Agent"><img src="./profile/cards/11a-project-1.svg" width="49%" alt="KrishiSeva Agent project" /></a>
-  <a href="https://github.com/gowtham-32112/SafeRoute"><img src="./profile/cards/11b-project-2.svg" width="49%" alt="SafeRoute project" /></a>
+  <a href="https://github.com/gowthamkumarratcha/KrishiSeva-Agent"><img src="./profile/cards/11a-project-1.svg" width="49%" alt="KrishiSeva Agent project" /></a>
+  <a href="https://github.com/gowthamkumarratcha/SafeRoute"><img src="./profile/cards/11b-project-2.svg" width="49%" alt="SafeRoute project" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/gowtham-32112/RAMA-AI-Assistant"><img src="./profile/cards/11c-project-3.svg" width="49%" alt="RAMA AI Assistant project" /></a>
-  <a href="https://github.com/gowtham-32112/BudgetByte"><img src="./profile/cards/11d-project-4.svg" width="49%" alt="BudgetByte project" /></a>
+  <a href="https://github.com/gowthamkumarratcha/RAMA-AI-Assistant"><img src="./profile/cards/11c-project-3.svg" width="49%" alt="RAMA AI Assistant project" /></a>
+  <a href="https://github.com/gowthamkumarratcha/BudgetByte"><img src="./profile/cards/11d-project-4.svg" width="49%" alt="BudgetByte project" /></a>
 </p>
 
 ## GitHub activity
